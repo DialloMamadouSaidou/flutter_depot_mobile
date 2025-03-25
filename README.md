@@ -1,0 +1,2 @@
+# flutter_depot_mobile
+version_mobile_de_mon_projet
